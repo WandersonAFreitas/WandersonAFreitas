@@ -1,82 +1,65 @@
-<h1 align="center">Hi 👋, I'm Wanderson de A. Freitas</h1>
-<h3 align="center">Development Coordinator | Systems Architect | Technical Leader</h3>
+# Wanderson de A. Freitas
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=WandersonAFreitas&label=Profile%20Views&color=0e75b6&style=flat" alt="WandersonAFreitas" />
-</p>
+**Gestão de Desenvolvimento de Software | Liderança de Times | IA aplicada à Engenharia**
 
-<p align="center">
-  <i>"Líder focado no desenvolvimento de equipes, promovendo um ambiente colaborativo e inovador."</i>
-</p>
+Coordeno mais de 38 pessoas no desenvolvimento de sistemas de gestão para operadoras de saúde. Passei por análise de sistemas, liderança técnica e Product Owner antes da coordenação, e uso essa base para aproximar negócio, produto e engenharia.
 
-<br>
+## Como atuo
 
-## 👨‍💻 About Me
+### Gestão de pessoas
 
-With **over 15 years of experience** in the technology sector, I specialize in leading high-performance agile teams and delivering strategic solutions. My focus goes beyond code: I am dedicated to **people development**, **change management**, and **process optimization**.
+- **Acompanhamento individual:** reuniões 1:1, feedback contínuo e plano de desenvolvimento individual (PDI)
+- **Desempenho e carreira:** avaliação de desempenho, reconhecimento e formação de lideranças
+- **Time:** contratação, onboarding, reunião de equipe e acompanhamento de clima
 
-I excel in handling adverse scenarios, motivating teams, and implementing agile methodologies to ensure efficiency and transparency in large-scale projects.
+### Cerimônias e entrega
 
----
+- **Cerimônias ágeis:** planning, daily, refinamento, review e retrospectiva
+- **Alinhamento:** priorização do backlog, reuniões com stakeholders e status report
+- **Indicadores:** lead time, cycle time, WIP e capacidade por sprint
 
-## 💼 Professional Journey
+### IA e automação
 
-### **Development Coordinator** | **Benner** *(Sep 2021 – Present)*
-Leading agile teams in the development of innovative solutions.
-- **Strategic Management**: Aligning technical delivery with business objectives.
-- **Operational Efficiency**: Removing impediments and optimizing development flows.
-- **Team Leadership**: Fostering a culture of collaboration and continuous improvement.
+- Agentes de IA e fluxos em n8n aplicados à rotina de gestão e desenvolvimento
 
-### **Senior Systems Analyst** | **Secretaria do Planejamento e Gestão do Ceará** *(Aug 2020 – Mar 2021)*
-- **Impact**: Led the development of an integrated system for the State Government of Ceará.
-- **Result**: Simplified state resource management and increased public administration transparency.
+## Projetos
 
-### **Senior Systems Analyst / Product Owner** | **Benner** *(Oct 2008 – Aug 2020)*
-- Acted as Tech Lead and Product Owner for critical products like **Benner Saúde AG** and **Benner Conecta**.
+### Gestão e IA
 
----
+| Projeto | O que faz | Stack |
+|---|---|---|
+| **Agent Factory** (privado) | Agentes de IA que apoiam estimativa, análise de negócio e análise de sistema, com agente revisor e aprovação humana | TypeScript, Node.js, PostgreSQL, Claude |
+| **WAF Dashboard** (privado) | Painel de priorização, capacidade por sprint, WIP e indicadores mensais | React, TypeScript, .NET 10, PostgreSQL, Docker |
+| **MS Project Integrator** (privado) | Sincroniza demandas e status com o cronograma no Microsoft Project | C#, VBA |
+| **WAF Gerente** (privado) | Base de conhecimento, prompts e automações para gestão de produtos | Claude Code, MCP, Python |
 
-## 🚀 Core Competencies
+### Produtos e arquitetura
 
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <h3>🧠 Leadership & Strategy</h3>
-      <p>Team Leadership & Mentoring</p>
-      <p>Project Planning & Management</p>
-      <p>Agile (Scrum / Kanban)</p>
-      <p>Change Management</p>
-    </td>
-    <td align="center" width="33%">
-      <h3>💻 Tech Stack</h3>
-      <p>.NET Core / C# / ASP.NET</p>
-      <p>Delphi (Legacy Modernization)</p>
-      <p>SQL Server / MySQL</p>
-      <p>Cloud Integration</p>
-    </td>
-    <td align="center" width="33%">
-      <h3>📈 Methodologies</h3>
-      <p>Product Ownership</p>
-      <p>System Analysis & Design</p>
-      <p>Performance Tuning</p>
-      <p>DevOps Culture</p>
-    </td>
-  </tr>
-</table>
+| Projeto | O que faz | Stack |
+|---|---|---|
+| [waf-maju](https://github.com/WandersonAFreitas/waf-maju) | Comunicação alternativa com cartões visuais para pessoas com autismo ou atraso severo na fala | React, TypeScript, Vite, Tailwind |
+| [waf-devtiss](https://github.com/WandersonAFreitas/waf-devtiss) | Valida XML e calcula o hash do padrão TISS (ANS) | .NET Core, React, Docker |
+| [puc-minas-tcc](https://github.com/WandersonAFreitas/puc-minas-tcc) | Arquitetura para controle ambiental e monitoramento de barragens | TypeScript, UML |
+| **WAF Bar** (privado) | Barra de produtividade para Windows, com menus e atalhos | Electron, JavaScript, C# |
 
----
+## Trajetória
 
-## 🎓 Education
+- **Benner**, Coordenador de Desenvolvimento (2021 – atual): squads de Regulação e Rede & Contas
+- **Seplag/CE**, Analista de Sistemas Sênior (2020 – 2021): liderança do desenvolvimento de um sistema integrado para o Governo do Ceará
+- **Benner**, Analista de Sistemas Sênior, Tech Lead e Product Owner (2008 – 2020): Benner Saúde AG e Benner Conecta
 
-*   **Postgraduate in Software Architecture and Distributed Systems**
-    *   *Pontifícia Universidade Católica de Minas Gerais*
-*   **Bachelor's in Systems Analysis**
-    *   *Universidade Paranaense*
+## Base técnica
 
----
+**IA e automação:** agentes de IA, Claude Code, MCP, n8n, Docker  
+**Desenvolvimento:** C#, .NET, Delphi, React, TypeScript  
+**Dados e qualidade:** SQL Server, PostgreSQL, MySQL, SonarQube  
+**Domínio:** saúde suplementar, padrão TISS, regulação e contas médicas
 
-## 🤝 Connect with Me
+## Formação
 
-<p align="center">
-<a href="https://linkedin.com/in/wandersonaraujofreitas" target="blank"><img align="center" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="wanderson-a-freitas" /></a>
-</p>
+- Pós-graduação em Arquitetura de Software Distribuído, PUC Minas
+- Bacharelado em Análise de Sistemas, Unipar
+
+## Contato
+
+[LinkedIn](https://linkedin.com/in/wandersonaraujofreitas)
